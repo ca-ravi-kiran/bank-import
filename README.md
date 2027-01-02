@@ -2,7 +2,7 @@
 Download the tool from
 https://www.planmytax.com/doku.php/winsoft
 
-y vouchers.** PlanMyTax Bank Import is a Windows utility that turns the rows of a bank statement (pasted from Excel, or opened from an Excel / text file) into **Receipt**, **Payment** and **Contra** vouchers for **Tally**. You can either save the vouchers as a Tally **XML** file, or **push them straight into the open Tally company** over Tally's HTTP port.
+**Bank statement → Tally vouchers.** PlanMyTax Bank Import is a Windows utility that turns the rows of a bank statement (pasted from Excel, or opened from an Excel / text file) into **Receipt**, **Payment** and **Contra** vouchers for **Tally**. You can either save the vouchers as a Tally **XML** file, or **push them straight into the open Tally company** over Tally's HTTP port.
 
 Version: *Alpha 1.0* &nbsp;|&nbsp; Platform: **Windows**
 
